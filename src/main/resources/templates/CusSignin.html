@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CUSTOMER SIGNIN PAGE</title>
+	
+	<!--bootsrap-->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	
+	<!-- Fonts -->
+	  <link href="https://fonts.googleapis.com" rel="preconnect">
+	  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+	  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;
+	      0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;
+		  0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;
+		  0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+		  rel="stylesheet">
+		  
+  <!--main.css-->
+  	<link href="css/cusSignin.css" rel="stylesheet">	  
+	
+  </head>
+  <body>
+	<nav class="navbar navbar-expand-xl fixed-top"> 
+	  <div class="container-fluid">
+
+	    <span class="header">POORNA</span>
+		<button class="navbar-toggler" type="button" 
+		            data-bs-toggle="collapse" 
+		            data-bs-target="#navbarText" 
+		            aria-controls="navbarText" 
+		            aria-expanded="false" 
+		            aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		</button>
+	    <div class="collapse navbar-collapse" id="navbarText">				
+	      <ul class="navbar-nav ms-auto">				
+			<li class="nav-item">
+			  <a class="nav-link" th:href="@{/Home}">Back</a>
+		    </li>
+	      </ul>
+	    </div>
+	  </div>
+	</nav>
+	
+	
+	<main>
+		<div th:if="${res != null}"
+		     class="alert alert-dismissible fade show mt-3"
+		     th:classappend="${res == 'ALREADY IN DB'} ? ' alert-danger' : ' alert-success'"
+		     role="alert">
+
+		    <span th:text="${res}"></span>
+		    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+		</div>
+		<div class="container">
+			<div class="left">		
+				<img th:src="@{/img/style1.jpg}" class="rounded-end" alt="style">
+				<img th:src="@{/img/style2.jpg}" class="rounded-end" alt="style">
+				<img th:src="@{/img/style3.jpg}" class="rounded-end" alt="style">
+				<img th:src="@{/img/style4.jpg}" class="rounded-end" alt="style">
+				<img th:src="@{/img/style5.jpg}" class="rounded-end" alt="style">
+				<img th:src="@{/img/style6.jpg}" class="rounded-end" alt="style">
+             <a th:href="@{/cusSignup}" class="btn btn-info">Don't you have an account yet➡️</a>	
+			</div>
+			<div class="right">		
+				<h2>SIGN IN</h2>	
+				<form  th:action="@{/cusLogin}" th:object="${loginDto}" method="post">
+					 <div class="mb-3">
+		  			    <label for="email" class="form-label">EMAIL</label>
+		  			    <input type="email" class="form-control" th:field="*{cEmail}" id="email">
+						<span th:if="${#fields.hasErrors('cEmail')}" th:errors="*{cEmail}"  
+																 class="text-danger"> </span>
+		  			  </div>
+					  <div class="mb-3">
+		  			    <label for="password" class="form-label">PASSWORD</label> 
+		  			    <input type="password" class="form-control" th:field="*{cPassword}" id="password">
+						<span th:if="${#fields.hasErrors('cPassword')}" th:errors="*{cPassword}"  
+																 class="text-danger"> </span>
+		  			  </div>
+					  
+				  <button type="submit" class="btn btn-primary">LOGIN</button>
+				  <a th:href="@{/CustomerReset}" class="btn">RESET</a>	
+				</form>
+			</div>			
+		</div>
+	</main>
+	<!-- Bootstrap JS  -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

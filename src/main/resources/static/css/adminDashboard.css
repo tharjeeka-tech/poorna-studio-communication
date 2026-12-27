@@ -1,0 +1,171 @@
+:root {
+  
+  scroll-behavior: smooth;
+}
+
+
+	/* Base style */
+	.main-navbar {
+	  background-color: #006400;
+	}
+
+	/* MOBILE & TABLET (≤1199px) */
+	@media (max-width: 1199px) {
+
+	  .main-navbar {
+	    width: 100%;
+	    height: auto;
+	  }
+
+	  .main-navbar .navbar-collapse {
+	    background-color:#006400;
+	    padding: 10px;
+	  }
+
+	  body {
+	    margin-top: 65px; 
+	  }
+	  .summery-section .row1{
+		margin:20px;
+  		}
+  		.summery-section .row2{
+			margin:20px;		
+  		}
+
+	}
+
+
+	/* DESKTOP (≥1200px) */
+	@media (min-width: 1200px) {
+
+	  .main-navbar {
+	    width: 250px;
+	    height: 100vh;
+	    position: fixed;
+	    top: 0;
+	    left: 0;
+	    padding: 20px 10px;
+	  }
+
+	  .main-navbar .container-fluid {
+	    flex-direction: column;
+	    align-items: flex-start;
+	  }
+
+	  .main-navbar .navbar-collapse {
+	    display: block !important; 
+	  }
+
+	  .main-navbar .navbar-nav {
+	    flex-direction: column;
+	    width: 100%;
+	  }
+
+	  .main-navbar .nav-link {
+	    width: 100%;
+	    padding: 10px 15px;
+	  }
+
+	  .navbar-toggler {
+	    display: none; 
+	  }
+
+	  body {
+	    margin-left: 250px; 
+	    margin-top: 0;
+	  }
+
+	  .navbar li:hover > a,
+	  .navbar .active,
+	  .navbar .active:focus {
+	      color:  #ffffff;
+	    }
+		
+		.summery-section .row1{
+			margin:50px;
+		}
+		.summery-section .row2{
+			margin:50px;	
+		}
+	}
+
+
+	body {
+		background: url('/img/green-bg2.jpg') repeat center center/cover;
+		height: auto;
+		overflow-y:auto;
+	 }
+	 
+	 h1,h2,h5{
+		padding:30px ;
+		text-align:center;
+		color:#006400;
+	 }
+	 
+	   ul{
+	  list-style: none;     
+	      padding: 0;
+	      margin: 0;
+	      display: flex;           
+	      flex-wrap: wrap;         
+	      gap: 15px;
+	   }
+	   ul a{
+	   text-decoration:none;
+	   color:00FF7F;
+
+	   }
+	   ul li a:hover {
+	       background-color: #008000;  
+	       color: white;
+	       border-color:#32CD32;
+	   }
+
+	  .welcome-section{
+		padding:20px;
+		text-align:center;
+		font-size:18px;
+	  }
+	  
+	  .welcome-section .card{
+		  width: 70%;
+		  margin: 30px auto;
+		  padding: 20px;
+		  text-align: justify;  
+		  color: #008000;
+		  font-size: 18px;
+		  line-height: 1.6;
+	  }
+	  
+	  .blink-alert {
+	    animation: blink 1s infinite;
+	  }
+
+	  @keyframes blink {
+	    0%   { opacity: 1; }
+	    50%  { opacity: 0; }
+	    100% { opacity: 1; }
+	  }
+	  
+	  .btn {
+	    padding: 2px 10px;
+	    font-weight: 500;
+	    border-radius: 6px;
+	    transition: 0.3s;
+		margin:10px;
+	  }
+
+	  .card-body{
+		  border-radius: 15px;
+	      transition: all 0.4s ease;
+	      cursor: pointer;
+	      overflow: hidden;
+	 	  background:#DCFCE7;
+	  }
+	  .card-body:hover{
+		  transform: scale(1.05);
+	      background: linear-gradient(135deg,#BBF451,#05DF72);
+	      color: #006400;
+	      box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+	      border: 1px solid #198754;
+	  }

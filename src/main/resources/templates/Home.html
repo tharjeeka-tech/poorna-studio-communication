@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HOME PAGE</title>
+	
+	<!--bootsrap-->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	
+	<!-- Fonts -->
+	  <link href="https://fonts.googleapis.com" rel="preconnect">
+	  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+	  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;
+	      0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;
+		  0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;
+		  0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+		  rel="stylesheet">
+		  
+	 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>	  
+
+	<!--  Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+	
+	<!--main.css-->
+	<link href="css/home.css" rel="stylesheet">
+	
+  </head>
+  <body>
+		<nav class="navbar navbar-expand-xl fixed-top"> 
+		  <div class="container-fluid">
+
+		    <span class="header">POORNA</span>
+			<button class="navbar-toggler" type="button" 
+			            data-bs-toggle="collapse" 
+			            data-bs-target="#navbarText" 
+			            aria-controls="navbarText" 
+			            aria-expanded="false" 
+			            aria-label="Toggle navigation">
+			      <span class="navbar-toggler-icon"></span>
+			</button>
+		    <div class="collapse navbar-collapse" id="navbarText">				
+		      <ul class="navbar-nav ms-auto">				
+		        <li class="nav-item">
+		          <a class="nav-link active" href="#hero-section">Home</a>
+		        </li>
+		
+		        <li class="nav-item">
+		          <a class="nav-link" href="#about-section">About</a>
+		        </li>
+		        <li class="nav-item">
+		          <a class="nav-link" href="#services">Services</a>
+		        </li>
+				<li class="nav-item">
+				   <a class="nav-link" href="#call-to-action">Call</a>
+			    </li>
+				<li class="nav-item">
+				   <a class="nav-link" href="#pricing">Pricing</a>
+			    </li>
+				<li class="nav-item">
+				  <a class="nav-link" href="#faq">FAQ</a>
+			    </li>
+				<li class="nav-item">
+				  <a class="nav-link" href="#gallery">Gallery</a>
+			    </li>
+				<li class="nav-item">
+				  <a class="nav-link" th:href="@{/adminLogin}">Admin</a>
+			    </li>
+				<li class="nav-item">
+				  <a class="nav-link" th:href="@{/cusSignin}">Customer</a>
+				 </li>
+				 <li class="nav-item">
+ 				  <a class="nav-link" th:href="@{/}">Back</a>
+ 				 </li>
+		      </ul>
+		    </div>
+		  </div>
+		</nav>
+		
+	<main  class="main">
+		<!-- hero Section -->
+	   <section id="hero-section" class="hero-section">
+			<div class="container-hero">
+		          <div class="hero">
+		            <h2 class="hero-h1">Welcome to <span>Our Poorna</span></h2>
+		            <p class="hero-p">"Welcome to POORNA Studio, where every frame tells a story. Our team specializes in portrait, wedding, and commercial
+		            photography, capturing moments with creativity, precision, and a touch of magic. Whether indoors or on location, we turn
+		            fleeting moments into timeless art."</p>
+		            <a href="#" class="#">Read More</a>
+		          </div>
+			 </div>	
+			 
+			 
+		</section>
+			 		
+	   <!-- About Section -->
+	   <section id="about-section" class="about section">
+		     <div class="container">
+				<div class="row position-relative">
+
+		          <div class="col-lg-7 about-img" data-aos="zoom-out" data-aos-delay="200"><img src="img/about.jpg"></div>
+
+		          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+		            <h2 class="inner-title">POORNA STUDIO & COMMUNICANTION</h2>
+		            <div class="our-story">		             
+		              <h3>Our Story</h3>
+		              <p>At <b><i>POORNA</i></b> Studio, photography is more than just clicking a button — it’s about telling stories that last a
+		              lifetime. Known for our exceptional wedding, portrait, and event photography, we combine creativity with the latest
+		              technology to deliver stunning, high-quality images.
+		              
+		              But that’s not all. Alongside our photography services, we offer a range of additional services to make your memories
+		              even more special. </p>
+		              <ul>
+		                <li><i class="bi bi-check-circle"></i> <span>Professional photo printing and custom framing to photo restoration.</span></li>
+		                <li><i class="bi bi-check-circle"></i> <span>Digital editing, and personalized photo gifts.</span></li>
+		                <li><i class="bi bi-check-circle"></i> <span> We also provide short video shoots for events, product showcases, and social media content.</span></li>
+		              </ul>
+		              <p>Whether you’re celebrating a milestone, promoting your brand, or preserving family memories, Pixel Perfect Studio is
+		              your one-stop destination for capturing, creating, and cherishing life’s most beautiful moments. </p>
+
+		              <div class="watch-video d-flex align-items-center position-relative">
+		                <i class="bi bi-play-circle"></i>
+		                <a href=video\3629511-hd_720_900_24fps.mp4 class="glightbox stretched-link">Watch Video</a>
+		              </div>
+		            </div>
+		          </div>
+
+				 </div>
+			 </div> 
+	   </section>
+	   
+	   <!-- Features 2 Section -->
+	   <section id="features-2" class="features section features-2">
+
+         <div class="container-section-title" data-aos="fade-up">
+           <h2>Features</h2>
+           <p>Why we are specialized in our service,</p>
+         </div>
+			 
+		 <div class="container">
+			<div class="row gy-4 justify-content-between">	
+				<div class="features-image col-lg-4 d-flex align-items-center" data-aos="fade-up">
+				  <img src="img/features.png" class="img-fluid" alt="">
+				</div>
+				
+				<div class="col-lg-7 d-flex flex-column justify-content-center">
+					<div class="features-item d-flex" data-aos="fade-up" data-aos-delay="200">
+			            <i class="bi bi-camera-reels flex-shrink-0"></i>
+			             <div>
+			               <h4><b>Professional Photography Services</b></h4>
+			               <p>Wedding, portrait, event, corporate, and product photography. </p>
+			             </div>
+					</div><!-- End Features Item-->
+					
+					<div class="features-item d-flex mt-5" data-aos="fade-up" data-aos-delay="300">
+			              <i class="bi bi-camera-reels flex-shrink-0"></i>
+			              <div>
+			                <h4><b> High-End Equipment</b></h4>
+			                <p> DSLR/mirrorless cameras, prime & zoom lenses, studio lighting, and backdrops.</p>
+			              </div>
+				    </div><!-- End Features Item-->
+					
+					<div class="features-item d-flex mt-5" data-aos="fade-up" data-aos-delay="400">
+			             <i class="bi bi-camera-reels flex-shrink-0"></i>
+			             <div>
+			               <h4><b>Advanced Photo Editing </b></h4>
+			               <p>Retouching, color grading, background removal, and creative effects. </p>
+			             </div>
+					</div><!-- End Features Item-->
+					
+
+					<div class="features-item d-flex mt-5 " data-aos="fade-up" data-aos-delay="500">
+					  <i class="bi bi-camera-reels flex-shrink-0"></i>
+					  <div>
+					    <h4><b>Custom Printing & Framing </b></h4>
+					    <p> Premium prints, canvas mounts, and tailored framing options</p>
+					  </div>
+					</div><!-- End Features Item-->
+				</div>
+			</div>	
+		 </div>	          
+	    </section>
+		
+		
+		<!-- Services Section -->
+		<section id="services" class="services section">
+			<!-- Section Title -->
+	        <div class="container-section-title" data-aos="fade-up">
+	            <h2>Additional services</h2>
+	            <p>We are providing variable things such as mobile, internet, printing, and related services. </p>
+		    </div>
+			
+			<div class="container">
+				<div class="row gy-4">
+					
+					<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+			            <div class="service-item position-relative">
+			              <div class="icon">
+			                <i class="bi bi-chat-square-text"></i>
+			              </div>
+			              <a href="#" class="stretched-link">
+			                <h3><b> Mobile & SIM Services</b></h3>
+			              </a>
+			              <p> New SIM card registration and activation,
+			              
+			              Mobile recharge and bill payment (prepaid/postpaid) and
+			              
+			              Number portability (MNP) assistance</p>
+			            </div>
+					</div>
+					
+					<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+			            <div class="service-item position-relative">
+			              <div class="icon">
+			                <i class="bi bi-chat-square-text"></i>    
+			              </div>
+			              <a href="#" class="stretched-link">
+			                <h3><b>Internet & Data Services </b></h3>
+			              </a>
+			              <p> Broadband/Wi-Fi connection setup,			              
+			                 Data pack recharge and top-ups and			              
+			                 Internet troubleshooting support</p>
+			            </div>
+				    </div>
+					
+					<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+			           <div class="service-item position-relative">
+			             <div class="icon">
+			               <i class="bi bi-chat-square-text"></i>
+			             </div>
+			             <a href="#" class="stretched-link">
+			               <h3><b> Printing & Photocopying</b></h3>
+			             </a>
+			             <p>Black & white / color printing,			             
+			               Photocopying and document scanning and			             
+			               Photo printing (passport size, ID photos) </p>
+			           </div>
+					</div>
+					
+					<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+			            <div class="service-item position-relative">
+			              <div class="icon">
+			                <i class="bi bi-chat-square-text"></i>
+			              </div>
+			              <a href="#" class="stretched-link">
+			                <h3><b>Mobile Accessories & Repairs </b></h3>
+			              </a>
+			              <p> Chargers, earphones, phone covers, screen guards and			              
+			              Basic phone repairs and battery replacement</p>
+			              <a href="service-details.html" class="stretched-link"></a>
+			            </div>
+					 </div>
+					 					 
+					 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+			             <div class="service-item position-relative">
+			               <div class="icon">
+			               <i class="bi bi-chat-square-text"></i>
+			               </div>
+			               <a href="#" class="stretched-link">
+			                 <h3><b>Online Services </b></h3>
+			               </a>
+			               <p> Email account setup,			               
+			               Online form filling and application submission and			               
+			               Digital payment services (UPI, PayPal, etc.)</p>
+			               <a href="service-details.html" class="stretched-link"></a>
+			             </div>
+					 </div>
+
+					 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+			            <div class="service-item position-relative">
+			              <div class="icon">
+			                <i class="bi bi-chat-square-text"></i>
+			              </div>
+			              <a href="#" class="stretched-link">
+			                <h3><b>Advertising & Promotion </b></h3>
+			              </a>
+			              <p>Printing business cards, flyers, posters and			              
+			              Social media page setup and promotion assistanc </p>			               
+			              <a href="service-details.html" class="stretched-link"></a>
+			            </div>
+					  </div>
+
+				</div>
+			</div>
+		</section>	
+		
+		<!-- Call To Action Section -->
+	    <section id="call-to-action" class="call-to-action section dark-background">
+
+	      <img src="img/cta-bg.jpg" alt="">
+	      <div class="container">
+	        <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+	          <div class="col-xl-10">
+	            <div class="text-center">
+	              <h3><b> Connect us </b></h3>
+	              <p>If you have any enquiries, feel free to contact us using the form below.</p>
+	              <a href="https://forms.gle/N7c25zcX1c1NYcka8" 
+				         target="_blank"  class="btn btn-outline-light px-5 py-3">Send Enquiry</a>
+	            </div>
+	          </div>
+	        </div>
+	      </div>
+
+	    </section>
+		
+		<!-- Pricing Section -->
+	    <section id="pricing" class="pricing section">
+			
+		  <!-- Section Title -->
+	      <div class="container section-title" data-aos="fade-up">
+	        <h2>Pricing</h2>
+	        <p>Our valuable services with low Charges.</p>
+	      </div>
+		  
+		  <div class="container" data-aos="zoom-in" data-aos-delay="100">
+	
+	          <div class="row g-4">
+				<div class="col-lg-4">
+		           <div class="pricing-item">
+		              <h3>Free Plan</h3>
+		              <div class="icon">
+		                <i class="bi bi-box"></i>
+		              </div>
+		              <h4><sup>rs</sup>0<span> / month</span></h4>
+		              <ul>
+		                <li><i class="bi bi-check"></i> <span> Free trial portrait session (5–10 minutes, with 1 edited photo).</span></li>
+		                <li><i class="bi bi-check"></i> <span> Free consultation on event photography or videography needs.</span></li>
+		                <li><i class="bi bi-check"></i> <span>Free consultation on event photography or videography needs. </span></li>
+		                <li class="na"><i class="bi bi-x"></i> <span>Free consultation on event photography or videography needs. </span></li>
+		                <li class="na"><i class="bi bi-x"></i> <span> Free photo resizing or compression for online use.</span></li>
+		              </ul>
+		              <div class="text-center"><a href="#" class="buy-btn">Buy Now</a></div>
+		            </div>
+		          </div>
+				  
+				  <div class="col-lg-4">
+		             <div class="pricing-item featured">
+		                <h3>Business Plan</h3>
+		                <div class="icon">
+		                  <i class="bi bi-rocket"></i>
+		                </div>
+
+		                <h4><sup>rs</sup>100000<span> / month</span></h4>
+		                <ul>
+		                  <li><i class="bi bi-check"></i> <span> Full-day wedding or event coverage (multiple photographers & videographers).</span></li>
+		                  <li><i class="bi bi-check"></i> <span> Cinematic wedding films with drones, slow-motion, and storytelling edits.</span></li>
+		                  <li><i class="bi bi-check"></i> <span>Multi-day commercial shoots (brand campaigns, model portfolios). </span></li>
+		                  <li><i class="bi bi-check"></i> <span> Large-format printing & framing of photos or art.</span></li>
+		                  <li><i class="bi bi-check"></i> <span> 3D virtual tours (for real estate or business marketing). </span></li>
+		                </ul>
+		                <div class="text-center"><a href="#" class="buy-btn">Buy Now</a></div>
+		             </div>
+				  </div>
+				  
+				  <div class="col-lg-4">
+		              <div class="pricing-item">
+		                <h3>Additional Plan</h3>
+		                <div class="icon">
+		                  <i class="bi bi-send"></i>
+		                </div>
+		                <h4><sup>rs</sup>999<span> / month</span></h4>
+		                <ul>
+		                  <li><i class="bi bi-check"></i> <span>High-end advertising campaign production (video + photography + graphics) </span></li>
+		                  <li><i class="bi bi-check"></i> <span>Documentary or corporate film production </span></li>
+		                  <li><i class="bi bi-check"></i> <span> International calling setup and recharge</span></li>
+		                  <li><i class="bi bi-check"></i> <span>Lost SIM blocking & replacement </span></li>
+		                  <li><i class="bi bi-check"></i> <span> VPN setup assistance</span></li>
+		                </ul>
+		                <div class="text-center"><a href="#" class="buy-btn">Buy Now</a></div>
+		              </div>
+				  </div>				  
+			  </div>
+		  </div>	
+		</section>	
+		
+		<!-- Faq Section -->
+	    <section id="faq" class="faq section">
+			
+		   <!-- Section Title -->
+		   <div class="container section-title" data-aos="fade-up">
+		      <h2>Frequently Asked Questions</h2>
+		      <p>Click below the questions<br> for clear your doubts, </p>
+		   </div>
+		   
+		   <div class="container">
+		     <div class="row justify-content-center">
+				<div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+					<div class="faq-container">
+						
+						<div class="faq-item faq-active">
+			                <h3>How much do you charge for a photo shoot?</h3>
+			                <div class="faq-content">
+			                  <p>Our basic portrait sessions start from , while 30000rs, event coverage and specialized shoots vary based on duration,
+			                  location, and requirements. We can provide a custom quote after discussing your needs. </p>
+			                </div>
+			                <i class="faq-toggle bi bi-chevron-right"></i>
+						</div><!-- End Faq item-->
+						
+						<div class="faq-item">
+			                <h3>How long will it take to get my photos/videos? </h3>
+			                <div class="faq-content">
+			                  <p> Standard delivery is 5 days for photos and 5-7 days for videos. Urgent delivery can be arranged at an extra cost.</p>
+			                </div>
+			                <i class="faq-toggle bi bi-chevron-right"></i>
+					    </div><!-- End Faq item-->
+						
+						<div class="faq-item">
+			               <h3>Do you give raw (unedited) photos? </h3>
+			               <div class="faq-content">
+			                 <p>We normally provide only edited, high-quality images. However, raw files can be purchased for an additional fee. </p>
+			               </div>
+			               <i class="faq-toggle bi bi-chevron-right"></i>
+						</div><!-- End Faq item-->
+						
+						<div class="faq-item">
+			                <h3>How soon can I get the final track?</h3>
+			                <div class="faq-content">
+			                  <p>Typically within two days, depending on the complexity of the project. </p>
+			                </div>
+			                <i class="faq-toggle bi bi-chevron-right"></i>
+					    </div><!-- End Faq item-->
+						
+						<div class="faq-item">
+			               <h3>How do I get a new SIM card?</h3>
+			               <div class="faq-content">
+			                 <p> Bring a valid ID (such as NIC or passport) and we can register and activate your SIM within minutes.</p>
+			               </div>
+			               <i class="faq-toggle bi bi-chevron-right"></i>
+					    </div><!-- End Faq item-->
+						
+						<div class="faq-item">
+			                <h3>Can I activate an international roaming service? </h3>
+			                <div class="faq-content">
+			                  <p>Yes, we can activate roaming and explain the charges before you travel. </p>
+			                </div>
+			                <i class="faq-toggle bi bi-chevron-right"></i>
+						</div><!-- End Faq item-->
+						
+					</div>
+				</div>					
+			 </div>			 
+		   </div>	 		
+		</section>
+		
+		<!-- Gallery Section -->
+	    <section id="gallery" class="gallery section">
+			
+			<!-- Section Title -->
+			<div class="container section-title" data-aos="fade-up">
+			  <h2>Gallery</h2>
+			  <p>These are some sample Photos of mine</p>
+			</div>
+			
+			<div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+				
+				<div class="row g-0">
+					<div class="col-lg-3 col-md-4">
+			            <div class="gallery-item">
+			              <a href="img/gallery/gallery-1.jpg" class="glightbox" data-gallery="images-gallery">
+			                <img src="img/gallery/gallery-1.jpg" alt="" class="img-fluid">
+			              </a>
+			            </div>
+				    </div>
+					
+					<div class="col-lg-3 col-md-4">
+			            <div class="gallery-item">
+			              <a href="img/gallery/gallery-2.jpg" class="glightbox" data-gallery="images-gallery">
+			                <img src="img/gallery/gallery-2.jpg" alt="" class="img-fluid">
+			              </a>
+			            </div>
+					</div>
+					
+					<div class="col-lg-3 col-md-4">
+			            <div class="gallery-item">
+			              <a href="img/gallery/gallery-3.jpg" class="glightbox" data-gallery="images-gallery">
+			                <img src="img/gallery/gallery-3.jpg" alt="" class="img-fluid">
+			              </a>
+			            </div>
+				    </div>
+					
+					<div class="col-lg-3 col-md-4">
+			           <div class="gallery-item">
+			             <a href="img/gallery/gallery-4.jpg" class="glightbox" data-gallery="images-gallery">
+			               <img src="img/gallery/gallery-4.jpg" alt="" class="img-fluid">
+			             </a>
+			           </div>
+					</div>
+					
+					<div class="col-lg-3 col-md-4">
+			           <div class="gallery-item">
+			             <a href="img/gallery/gallery-5.jpg" class="glightbox" data-gallery="images-gallery">
+			               <img src="img/gallery/gallery-5.jpg" alt="" class="img-fluid">
+			             </a>
+			           </div>
+					</div>
+					
+					<div class="col-lg-3 col-md-4">
+					           <div class="gallery-item">
+					             <a href="img/gallery/gallery-6.jpg" class="glightbox" data-gallery="images-gallery">
+					               <img src="img/gallery/gallery-6.jpg" alt="" class="img-fluid">
+					             </a>
+					           </div>
+				    </div>
+					
+					<div class="col-lg-3 col-md-4">
+					            <div class="gallery-item">
+					              <a href="img/gallery/gallery-7.jpg" class="glightbox" data-gallery="images-gallery">
+					                <img src="img/gallery/gallery-7.jpg" alt="" class="img-fluid">
+					              </a>
+					            </div>
+					</div>
+					
+					<div class="col-lg-3 col-md-4">
+					            <div class="gallery-item">
+					              <a href="img/gallery/gallery-8.jpg" class="glightbox" data-gallery="images-gallery">
+					                <img src="img/gallery/gallery-8.jpg" alt="" class="img-fluid">
+					              </a>
+					            </div>
+					 </div>					
+				</div>				
+			</div>			
+		</section>	
+		
+		<!-- Contact Section -->
+		<section id="contact" class="contact section">
+			<!-- Section Title -->
+	      <div class="container section-title" data-aos="fade-up">
+	        <h2>Contact</h2>
+	        <p><small><b><i>If you have any questions,</i></b></small></p>
+	      </div>
+		  
+		  <div class="container" data-aos="fade" data-aos-delay="100">
+	         <div class="row gy-4">
+				
+				<div class="col-lg-4">
+					<div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+			             <i class="bi bi-geo-alt flex-shrink-0"></i>
+			             <div>
+			               <h3>Address</h3>
+			               <p>No-01,Cheddipalayam-north,
+			               Batticaloa , <br>			               
+			               Post-code:30194,<br>
+			             Srilanka.</p>
+			             </div>
+					</div>
+					
+					<div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+			              <i class="bi bi-telephone flex-shrink-0"></i>
+			              <div>
+			                <h3>Call Us</h3>
+			                <p>0652058857</p>
+			              </div>
+					</div>
+					
+					<div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+			             <i class="bi bi-envelope flex-shrink-0"></i>
+			             <div>
+			               <h3>Email Us</h3>
+			               <p>poornaclint@gmail.comm</p>
+			             </div>
+					</div>					
+				</div>  <!--.....-->
+				
+				<div class="col-lg-8">
+					<form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+						<div class="row gy-4">
+						   <div class="col-md-6">
+			                 <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+			               </div>
+
+			               <div class="col-md-6 ">
+			                 <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+			               </div>
+
+			               <div class="col-md-12">
+			                 <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+			               </div>
+
+			               <div class="col-md-12">
+			                 <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+			               </div>
+						   
+						   <div class="col-md-12 text-center">
+		                    <!-- <div class="loading">Loading</div>
+		                     <div class="error-message"></div>
+		                     <div class="sent-message">Your message has been sent. Thank you!</div>-->
+		                     <button type="submit">Send Message</button>
+					       </div>
+						   
+						</div>
+					</form>
+				</div>
+				
+				
+			 </div>
+		  </div>
+		</section>
+		
+	</main>	
+	<footer  id="footer" class="footer light-background">
+			<div class="container">
+			     <h3 class="sitename">Poorna</h3>
+			     <p><i><small><b>"Explore our creative packages"</b></small></i></p>
+			     <div class="social-links d-flex justify-content-center">
+			       <a href=""><i class="bi bi-twitter-x"></i></a>
+			       <a href=""><i class="bi bi-facebook"></i></a>
+			       <a href=""><i class="bi bi-instagram"></i></a>
+			       <a href=""><i class="bi bi-linkedin"></i></a>
+			     </div>
+			     <div class="container">
+			       <div class="copyright">
+			         <span>Copyright</span> <strong class="px-1 sitename">Poorna</strong> <span>All Rights Reserved</span>
+			       </div>
+			       <div class="credits">
+			         
+			         Designed by <a href="#">Poorna</a>
+			       </div>
+			     </div>
+		  </div>
+	</footer>	
+	<!-- Bootstrap JS  -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+	<!-- Main JS -->
+	<script src="js/home.js"></script>	
+  </body>
+</html>
+
+
+
+
+
+

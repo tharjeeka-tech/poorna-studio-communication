@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SERVICES PAGE</title>
+	
+	<!--bootsrap-->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	
+	<!-- Fonts -->
+	  <link href="https://fonts.googleapis.com" rel="preconnect">
+	  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+	  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;
+	      0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;
+		  0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;
+		  0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+		  rel="stylesheet">
+		  
+  <!--main.css-->
+  	<link href="css/services.css" rel="stylesheet">	  
+	
+  </head>
+  <body>
+	<nav class="navbar navbar-expand-xl fixed-top"> 
+	  <div class="container-fluid">
+
+	    <span class="header">POORNA</span>
+		<button class="navbar-toggler" type="button" 
+		            data-bs-toggle="collapse" 
+		            data-bs-target="#navbarText" 
+		            aria-controls="navbarText" 
+		            aria-expanded="false" 
+		            aria-label="Toggle navigation">
+		      <span class="navbar-toggler-icon"></span>
+		</button>
+	    <div class="collapse navbar-collapse" id="navbarText">				
+	      <ul class="navbar-nav ms-auto">				
+			<li class="nav-item">
+			  <a class="nav-link" th:href="@{/adminDashboard}" >Back</a>
+		    </li>
+	      </ul>
+	    </div>
+	  </div>
+	</nav>
+	
+	<main class="container">
+		<div class="container card" >
+			<div th:if="${res != null}"
+			     class="alert alert-dismissible fade show mt-3"
+			     th:classappend="${res == 'ALREADY IN DB'} ? ' alert-danger' : ' alert-success'"
+			     role="alert">
+
+			    <span th:text="${res}"></span>
+			    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+			</div>
+		<h2>MANAGE YOUR STUDIO SERVICES</h2>
+		<section class="serviceAdd card">
+			<div class="add">
+				<h3>ADD YOUR SERVICES</h3>
+					<form th:action="@{/serviceAdd}" th:object="${insertDto}" method="post">
+					  <div class="mb-3">
+					    <label for="serviceid" class="form-label">SERVICE ID</label>
+					    <input type="text" class="form-control"  th:field="*{serviceId}">
+						<span th:if="${#fields.hasErrors('serviceId')}" th:errors="*{serviceId}"  
+												 class="text-danger"> </span>
+					  </div>
+					  <div class="mb-3">
+					    <label for="serviceName" class="form-label">SERVICE</label>
+					    <input type="text" class="form-control" th:field="*{sName}">
+						<span th:if="${#fields.hasErrors('sName')}" th:errors="*{sName}"  
+																 class="text-danger"> </span>
+					  </div>
+					  <div class="mb-3">
+	  				    <label for="price" class="form-label">PACKAGE PRICE</label>
+	  				    <input type="text" class="form-control" th:field="*{sPrice}" >
+						<span th:if="${#fields.hasErrors('sPrice')}" th:errors="*{sPrice}"  
+																 class="text-danger"> </span>
+	  				  </div>
+	  				  <div class="mb-3">
+	  				    <label for="status" class="form-label">SERVICE DESCRIPTION</label>
+						<textarea th:field="*{sDescription}" rows="6" class="form-control" maxlength="1000">							
+						</textarea>
+						<span th:if="${#fields.hasErrors('sDescription')}" th:errors="*{sDescription}"  
+																 class="text-danger"> </span>
+	  				  </div>
+					  <div class="mb-3">
+  	  				    <label for="status" class="form-label">STATUS</label>
+						<select class="form-control" th:field="*{sStatus}">
+						       <option value="">--Select--</option>
+						       <option value="AVAILABLE">Available</option>
+						       <option value="UNAVAILABLE">Unavailable</option>
+						   </select>
+  						<span th:if="${#fields.hasErrors('sStatus')}" th:errors="*{sStatus}"  
+  																 class="text-danger"> </span>
+  	  				  </div>
+					  
+					  <button type="submit" class="btn btn-primary">ADD</button>
+					</form>
+			</div>
+		</section>
+		<section class="updatingSection card">
+			<div class="search">
+					<div>
+					   <h3>SEARCH THE SERVICE ID</h3>
+						<form th:action="@{/serviceSearch}" th:object="${getDto}" method="post">
+							<div class="mb-3">
+								<label class="form-label">SERVICE ID</label>
+								<input type="text" th:field="*{serviceId}" class="form-control" required>						
+								<span class="text-danger mt-1"
+									     th:if="${#fields.hasErrors('serviceId')}"
+									     th:errors="*{serviceId}">
+								</span>
+							</div>
+							<button type="submit" class="btn btn-primary">SEARCH</button>
+						</form>
+					</div>	
+				
+				<div th:if="${insertDto != null}" class="show-card">
+				    <form  th:object="${insertDto}" method="post">
+						<label class="form-label">SERVICE ID</label>
+						<input type="text" th:field="*{serviceId}" class="form-control" readonly>
+						
+						<label class="form-label">SERVICE</label>
+						<input type="text" th:field="*{sName}" class="form-control" readonly>
+						
+						<label class="form-label">PRICE</label>
+						<input type="text" th:field="*{sPrice}" class="form-control" readonly>
+						
+						<label class="form-label">DESCRIPTION</label>
+						<input type="text" th:field="*{sDescription}" class="form-control" readonly>
+						
+						<label class="form-label">STATUS</label>
+						<input type="text" th:field="*{sStatus}" class="form-control" readonly>
+					</form>				
+				</div>	
+			</div>
+			<hr>
+			<div class="update">
+				<h3>UPDATE</h3>
+				<form th:action="@{/serviceUpdate}" th:object="${insertDto}" method="post">
+					 <div class="mb-3">
+					    <label for="serviceid" class="form-label">SERVICE ID</label>
+					    <input type="text" class="form-control" th:field="*{serviceId}" readonly>
+					  </div>
+					  <div class="mb-3">
+					    <label class="form-label">SERVICE</label>
+					    <input type="text" class="form-control" th:field="*{sName}" required>
+						<span th:if="${#fields.hasErrors('sName')}" th:errors="*{sName}"  
+														 class="text-danger"> </span>
+					  </div>
+					  <div class="mb-3">
+	  				    <label class="form-label">PACKAGE PRICE</label>
+	  				    <input type="text" class="form-control" th:field="*{sPrice}" required>
+						<span th:if="${#fields.hasErrors('sPrice')}" th:errors="*{sPrice}"  
+															 class="text-danger"> </span>
+	  				  </div>
+					  <div class="mb-3">
+  	  				    <label class="form-label">SERVICE DESCRIPTION</label>
+  						<textarea th:field="*{sDescription}" rows="6" maxlength="1000" class="form-control">
+							
+						</textarea>
+  						<span th:if="${#fields.hasErrors('sDescription')}" th:errors="*{sDescription}"  
+  																 class="text-danger"> </span>
+  	  				  </div>
+	  				  <div class="mb-3">
+	  				    <label class="form-label">STATUS</label>
+						<select class="form-control" th:field="*{sStatus}">
+						       <option value="">--Select--</option>
+						       <option value="AVAILABLE">Available</option>
+						       <option value="UNAVAILABLE">Unavailable</option>
+						   </select>
+  						<span th:if="${#fields.hasErrors('sStatus')}" th:errors="*{sStatus}"  
+  																 class="text-danger"> </span>
+	  				  </div>
+					  
+					  <button type="submit" class="btn btn-primary">UPDATE</button>	
+				</form>
+			</div>
+			<hr>
+			<div class="delete">
+				<h3>DELETE</h3>
+				<form  th:action="@{/serviceDelete}" th:object="${getDto}" method="post"
+					onsubmit="return confirm('Are you sure you want to delete this service?');">
+				    <div class="mb-3">
+					    <label class="form-label">SERVICE ID</label>
+					    <input type="text" class="form-control"  th:field="*{serviceId}">
+					</div>
+					<button type="submit" class="btn btn-danger">DELETE</button>	
+				</form>
+			</div>	
+		</section>
+	</main>
+	
+	<!-- Bootstrap JS  -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html  lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CUSTOMER DASHBOARD PAGE</title>
+	
+	<!--bootsrap-->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	
+	<!-- Fonts -->
+	  <link href="https://fonts.googleapis.com" rel="preconnect">
+	  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+	  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;
+	      0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;
+		  0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;
+		  0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+		  rel="stylesheet">
+		  
+	 <!-- animate -->	  
+	 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>		  
+		  
+  <!--main.css-->
+  	<link href="css/CusDashboard.css" rel="stylesheet">	  
+	
+  </head>
+  <body>
+	<nav class="navbar navbar-expand-xl navbar-dark main-navbar fixed-top">
+	  <div class="container-fluid flex-xl-column align-items-xl-start">
+
+	    <span class="header text-white fs-4 mb-xl-4">POORNA</span>
+
+	    <button class="navbar-toggler" type="button" 
+	            data-bs-toggle="collapse" 
+	            data-bs-target="#navbarText">
+	      <span class="navbar-toggler-icon"></span>
+	    </button>
+
+	    <div class="collapse navbar-collapse w-100" id="navbarText">
+	      <ul class="navbar-nav ms-auto ms-xl-0 flex-xl-column w-100">
+
+	        <li class="nav-item"><a class="nav-link" href="#">ABOUT OUR SERVICES</a></li>
+	        <li class="nav-item"><a class="nav-link" th:href="@{/booking}">BOOK NOW</a></li>
+	        <li class="nav-item"><a class="nav-link" th:href="@{/payment}">PAYMENT</a></li>
+	        <li class="nav-item"><a class="nav-link" th:href="@{/customerMyBooking}">MY BOOKING</a></li>
+	       <!-- <li class="nav-item"><a class="nav-link" th:href="@{/cusSignin}">BACK</a></li>-->
+	        <li class="nav-item"><a class="nav-link" th:href="@{/logout}" >LOGOUT</a></li>
+
+	      </ul>
+	    </div>
+	  </div>
+	</nav>
+	<main class="container">
+
+		<h1>Here is Your Control Panel</h1>
+	<section>
+		<article class="card article-card ">
+		   At Poorna Studio, we are committed to delivering exceptional quality through every service we provide. 
+		   Our team combines creativity, technical expertise, and attention to detail to ensure each moment is captured
+		   with precision and artistry. We use modern equipment and advanced editing techniques to produce clear, vibrant,
+		   and timeless results that truly reflect your special occasions.
+
+		   We understand the importance of reliability and efficiency, which is why we focus on providing a smooth and
+		   hassle-free experience from start to finish. From booking to final delivery, our process is designed to be simple,
+		   transparent, and client-friendly. Our professionals work closely with you to understand your expectations and 
+		   bring your vision to life.
+
+		   With a strong commitment to quality and quick turnaround times, we ensure that your photos and videos are delivered
+		   promptly without compromising standards. At Poorna Studio, your satisfaction is our priority, and we strive to 
+		   create memories you will cherish forever.
+		   
+		   </article>
+
+		   <div class="container text-center">
+		       <h5>Service Highlights & Information</h5>
+
+		       <div class="row g-2">
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card1 card">
+						<strong>Special Discounts & Seasonal Offers :</strong>
+						Attractive discounts are provided for wedding packages, multiple session bookings, repeat customers, 
+						and seasonal promotional events. Customized package pricing is also available for large-scale functions.
+		               </div>
+		           </div>
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card2 card">
+						   <strong>Professional Booking Procedure :</strong>
+							 All bookings are handled through a structured confirmation process including inquiry review, package discussion,
+							 date availability checking, advance payment confirmation, and official booking approval.
+		               </div>
+		           </div>
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card1 card">
+		                   <strong>Customer Inquiry & Order Handling :</strong>
+						   Our team responds promptly to customer inquiries and provides detailed guidance regarding packages, schedules,
+						   pricing, and service availability to ensure clear communication throughout the booking process.
+		               </div>
+		           </div>
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card2 card">
+		                   <strong>Event Planning & Coordination :</strong>
+						   Before each session, we carefully discuss customer expectations, event schedules, preferred photography styles,
+						   locations, and special requirements to ensure smooth event coverage.
+		               </div>
+		           </div>
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card1 card">
+		                   <strong>Editing & Production Time :</strong>
+						   Photo editing, video processing, album designing, and final production are completed within the agreed timeline
+						   while maintaining high-quality standards and professional finishing.
+		               </div>
+		           </div>
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card2 card">
+		                   <strong>Fast & Secure Delivery Process :</strong>
+						   Completed orders are carefully reviewed and delivered through secure digital transfer methods, printed albums,
+						    or physical collections according to customer preference.
+		               </div>
+		           </div>
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card1 card">
+		                   <strong>Quality Assurance During Delivery :</strong>
+				               Every photo album, video project, Passport Photo, ID Resize, Color Correction, frame and Retouching
+							    undergoes final quality inspection before delivery to ensure clarity, accuracy, and customer satisfaction.
+					         
+		               </div>
+		           </div>
+
+		           <div class="col-md-6">
+		               <div class="p-3 dashboard-card2 card">
+		                   <strong>Flexible Customization Options :</strong>
+						   Clients can request additional edits, customized album styles, special effects, background music selection,
+						   framing options, and personalized designs for their final products.
+		               </div>
+		           </div>
+
+		       </div>
+		   </div>
+ 
+		<div class="booking-alert p-3">
+			  <div class="alert alert-warning blink-alert" role="alert">
+				🚨 Your invoice arrived!
+			  </div>
+		</div>
+	</section>	 
+	<section class="service-details card">
+		<h2>OUR VALUABLE SERVICES</h2>
+		 <div>			
+			<ul>
+			    <li th:each="s : ${serviceList}">
+			        <a th:href="@{/customerDashboard(serviceId=${s.serviceId})}"
+			           th:text="${s.sName}">
+			        </a>
+			    </li>
+			</ul>
+
+			<div th:if="${selectedService != null}" class="shown-details card">
+			    <h3 th:text="${selectedService.sName}"></h3>
+			    <p th:text="${selectedService.sDescription}"></p>
+				<b>PRICE:<p th:text="${selectedService.sPrice}"></p></b>
+				<p th:text="${selectedService.sStatus}"></p>
+			</div>
+		 </div>
+		 <span><small>If you require any additional information, please don’t hesitate 
+			to contact us via phone or email. Our team is ready to assist you.</small></span>
+	</section>	
+	<section class="my-booking card"></section>	
+	</main>
+	<!-- Bootstrap JS  -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	
+	<!-- Main JS -->
+		<script src="js/cusDashboard.js"></script>	
+  </body>
+</html>
